@@ -1,0 +1,1 @@
+{"body":"{\n    \"username\": \"mike_ross\",\n    \"email\": \"mike@example.com\",\n    \"password\": \"SecurePass789\"\n  },","expose":true,"level":"error","status":400,"statusCode":400,"type":"entity.parse.failed"}
